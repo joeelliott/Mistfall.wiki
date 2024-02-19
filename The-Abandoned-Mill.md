@@ -1,0 +1,2 @@
+# The Abandoned Mill
+Located on the outskirts of town, this mill whispers tales of a bygone era. Its creaky wheels stand still, shadowed by the overgrown foliage. Inside, the scent of old grain lingers.
