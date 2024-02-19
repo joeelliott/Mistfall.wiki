@@ -1,5 +1,5 @@
 # The Cavern
-coming soon
+Hidden beneath a nondescript hill, this cavern sparkles sometimes overwhelmingly.
 
 # The Characters
 ## Dolgrin, the Stoic Guardian
